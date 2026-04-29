@@ -1,1 +1,1 @@
-print("hola ITEC 2026")
+print(´hola Github, estoy estudiando en el ITEC EL MOLINO´)
